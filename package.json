@@ -1,0 +1,27 @@
+{
+  "name": "exemplo.uso.webdriver",
+  "version": "1.0.0",
+  "description": "exemplo simples de como usar webdriver com javascript e mocha",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aripereto/exemplo.uso.webdriver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Aripereto/exemplo.uso.webdriver/issues"
+  },
+  "homepage": "https://github.com/Aripereto/exemplo.uso.webdriver#readme",
+  "dependencies": {
+    "mocha": "^11.7.6",
+    "selenium": "^2.20.0",
+    "selenium-webdriver": "^4.44.0",
+    "webdriver": "^9.27.2"
+  }
+}
